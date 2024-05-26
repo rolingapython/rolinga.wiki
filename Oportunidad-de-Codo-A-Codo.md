@@ -1,0 +1,2 @@
+Codo a Codo 4.0 es un Programa de enseñanza en Programación, destinado a personas jóvenes y adultas, que cuenten con título secundario. Tiene como objetivo brindar herramientas que faciliten la inserción laboral en el sector IT, necesarias para mejorar la empleabilidad de las personas.
+    Tener esta oportunidad nos permitio trabajar en un equipo de desarrollo implementar flujos de trabajo de git como TrunkBased , js , css , html y poder conectarlos con WebServices Restful APIS .
